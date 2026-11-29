@@ -1,0 +1,14 @@
+name: info
+on: push
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hostname
+        run: hostname
+      - name: gebruike
+        run: whoami
+      - name: OS
+        run: uname -a
+      - name: workdir
+        run: ls -la
